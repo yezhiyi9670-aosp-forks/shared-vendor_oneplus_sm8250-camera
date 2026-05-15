@@ -9,7 +9,7 @@ android_app_import {
 	name: "OnePlusGallery",
 	owner: "oneplus",
 	apk: "proprietary/product/priv-app/OnePlusGallery/OnePlusGallery.apk",
-	overrides: ["Photos", "Gallery2"],
+	overrides: [], // Do not override Lineage apps "Photos", "Gallery2"
 	certificate: "platform",
 	privileged: true,
 	product_specific: true,
@@ -19,7 +19,7 @@ android_app_import {
 	name: "OnePlusCamera",
 	owner: "oneplus",
 	apk: "proprietary/product/priv-app/OnePlusCamera/OnePlusCamera.apk",
-	overrides: ["Camera2", "Aperture"],
+	overrides: [], // Do not override Lineage apps "Camera2", "Aperture"
 	certificate: "platform",
 	dex_preopt: {
 		enabled: false,
